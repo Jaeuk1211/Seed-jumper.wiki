@@ -10,15 +10,18 @@ There are two modes of exercise program.
 - Endless
 The exercise class works through communication with the exercise detection server. For programming information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).  
 
-### Challenge Mode
-*사진*  
+### Challenge Mode   
 In the challenge program, you can choose the difficulty level and genre.  
 To play the upper level, lower level should be cleared.  
 Through this, users who are not familiar with exercise can gradually increase their exercise intensity. 
   
 The challenge mode also provides sound feedback. 
 In addition to voice counting, it induces user motivation through music. The type of music can be selected by genre selection.  
-Also, the level and genre determine the items that can be obtained after clearing the exercise. Experience various exercise programs and acquire various items. the items can be used on the garden page.  
+Also, the level and genre determine the items that can be obtained after clearing the exercise. Experience various exercise programs and acquire various items. the items can be used on the garden page. 
+
+> Information for exercise programs and itmes:
+> ![programs](https://user-images.githubusercontent.com/82634312/160770390-8a7f252d-a5cc-4d4d-90d4-abfd8dacf81b.PNG)  
+
 
 ### Endless Mode
 *사진*  
