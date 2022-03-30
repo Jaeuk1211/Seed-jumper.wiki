@@ -46,8 +46,11 @@ print('socket now listening...')
 ```
 
 ## Client
+The client receives the exercise progress information from the server and continuously updates it.  
+Therefore, the application acts as a client in the seed jumper.  
+
 ```
-MyClientTask myClientTask = new MyClientTask("127.0.01", 7777, message);
+MyClientTask myClientTask = new MyClientTask(address, portNum, message);
         myClientTask.execute();
 ```
 ```
