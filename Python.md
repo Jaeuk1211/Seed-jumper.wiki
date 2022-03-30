@@ -1,6 +1,6 @@
 page for python
 
-### Network Connection
+# Network Connection
 ```
 HOST = ""
 PORT = 7777
