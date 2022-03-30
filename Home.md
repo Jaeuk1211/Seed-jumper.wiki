@@ -1,4 +1,9 @@
 Welcome to the Seed-jumper wiki!
+# System Architecture
+![systemStructure](https://user-images.githubusercontent.com/82634312/160761510-62952cf6-7481-4038-bc34-6c416e3525c3.PNG)
+
+*설명 추가*
+
 # Network Connection
 This is a page for guide coonection structure.
 - OverView
