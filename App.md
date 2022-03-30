@@ -19,7 +19,8 @@ The challenge mode also provides sound feedback.
 In addition to voice counting, it induces user motivation through music. The type of music can be selected by genre selection.  
 Also, the level and genre determine the items that can be obtained after clearing the exercise. Experience various exercise programs and acquire various items. the items can be used on the garden page. 
 
-> Information for exercise programs and itmes:
+> Information for exercise programs and itmes:  
+>  
 > ![programs](https://user-images.githubusercontent.com/82634312/160770390-8a7f252d-a5cc-4d4d-90d4-abfd8dacf81b.PNG)  
 
 
