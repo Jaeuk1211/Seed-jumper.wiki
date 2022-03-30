@@ -25,10 +25,14 @@ Also, the level and genre determine the items that can be obtained after clearin
 
 
 ### Endless Mode
-*사진*  
+![endless](https://user-images.githubusercontent.com/82634312/160771769-016a1eab-6de3-4add-828a-2b2488c53b5a.PNG)
+
 Endless mode is appropriate to test the user's current athletic ability.  
-This mode does not stop until the user stops exercising. There are no musical elements like the challenge mode, but it feeds back the user's exercise status through voice counting.  
-Infinite mode can also acquire items. There is a list of items different from the challenge.
+When entering this mode, an exercise program is recommended based on the user's exercise record.  
+This mode does not stop until the user stops exercising. users test their physical and endurance with programs that best suit them.  
+     
+There are no musical elements like the challenge mode, but it feeds back the user's exercise status through voice counting.  
+Endless mode can also acquire items. There is a list of items different from the challenge.
   
 # Garden
 ## field
