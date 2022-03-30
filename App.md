@@ -1,5 +1,21 @@
 ![GUI](https://user-images.githubusercontent.com/82634312/160730901-632eceeb-c6d5-4edf-b80f-559e9db276c1.PNG)
 
+Seed jumper applications are an important factor in motivating users to exercise.  
+An application is the closest mobile form to modern people, and is the most effective form of continuing to communicate with users.  
+We expect continuous motivation from close contact with user by this.  
+  
+Our seed jumper app consists of three main parts.
+* Main Page  
+-Information  
+-Exercise  
+  
+* Garden
+* My Page  
+  
+Each element helps exercise and stimulates the desire to collect, stimulating a sense of accomplishment and motivation.  
+It also helps users manage their own exercise records. This is in a different direction from collection (관련 자료가 있었던것으로 기억함. 추가 필요). Additional motivation is required.  
+  
+
 # Main Page
 ## Information
 칼로리 소모량과 원형 프로그레스바에 대한 설명을 작성하면 좋을것 같습니다...  
