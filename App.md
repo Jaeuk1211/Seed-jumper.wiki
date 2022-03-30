@@ -13,7 +13,7 @@ Our seed jumper app consists of three main parts.
 * My Page  
   
 Each element helps exercise and stimulates the desire to collect, stimulating a sense of accomplishment and motivation.  
-It also helps users manage their own exercise records. This is in a different direction from collection (관련 자료가 있었던것으로 기억함. 추가 필요). Additional motivation is required.  
+It also helps users manage their own exercise records. This is in a different direction. (관련 자료가 있었던것으로 기억함. 추가 필요).  
   
 
 # Main Page
