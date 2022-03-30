@@ -11,7 +11,7 @@ The connection to the seed-jumper basically uses socket communication, and the c
 Information will continue to be updated via communication.  
 
 First, when the server opens the connection and waits for a request, the client sends the request and receives an answer.  
-#### *So, the server must be open for connection.*
+*So, the server must be open for connection.*
 
 ## Server
 For seed jumpers, the Python program (exercise detection) plays the role of the server.  
