@@ -25,7 +25,6 @@ Also, the level and genre determine the items that can be obtained after clearin
 
 
 ### Endless Mode
-![endless](https://user-images.githubusercontent.com/82634312/160771769-016a1eab-6de3-4add-828a-2b2488c53b5a.PNG)
 
 Endless mode is appropriate to test the user's current athletic ability.  
 When entering this mode, an exercise program is recommended based on the user's exercise record.  
