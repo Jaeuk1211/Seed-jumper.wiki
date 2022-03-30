@@ -83,15 +83,3 @@ public class MyClientTask extends AsyncTask<Void, Void, Void>
             return null;
         }
 ```
-```
-//socket communication class
-    public class MyClientTask extends AsyncTask<Void, Void, Void>
-```
-```
-//socket communication class
-    public class MyClientTask extends AsyncTask<Void, Void, Void>
-```
-```
-//socket communication class
-    public class MyClientTask extends AsyncTask<Void, Void, Void>
-```
