@@ -1,24 +1,25 @@
 ![GUI](https://user-images.githubusercontent.com/82634312/160730901-632eceeb-c6d5-4edf-b80f-559e9db276c1.PNG)
 
 # Main Page
-
-# Garden
-
-# My Page
-
-# Exercise
+## Exercise
 There are two modes of exercise program.
 - Challenge
 - Endless
 
 There are two modes of exercise program.
 In the challenge program, you can choose the difficulty level and genre. Infinite mode recommends a program.  
-Network communication has been used. Please refer to the following items for more information.  
+The exercise class works through communication with the exercise server. For more information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).
+  
+# Garden
+
+# My Page
   
   
 # Network Connection
-Communication takes place in the excise class  
+the application acts as a client in the seed jumper. 
+Communication takes place in the exercise class.  
 The client receives and displays the progress of the exercise from the server while delivering the exercise program information.  
+The information continuously is updated.    
 
 ```
 MyClientTask myClientTask = new MyClientTask(address, portNum, message);
