@@ -8,28 +8,15 @@
 
 # Network Connection
 This is a page for guide coonection structure.
-- OverView
-- Server
-- Client
 
-## Overview
 ![connection_structure](https://user-images.githubusercontent.com/82634312/160727611-4c0b3707-7edc-4c53-a395-7be767df8fe5.PNG)
 
 The connection to the seed-jumper basically uses socket communication, and the client receives information from the server.  
-Information will continue to be updated via communication.  
-
-First, when the server opens the connection and waits for a request, the client sends the request and receives an answer.  
-*So, the server must be open for connection.*
-
-## Server
-For seed jumpers, the Python program (exercise detection) plays the role of the server.  
-This program checks the progress of exercise and generates information primarily. The information is communicated to the client via a connection.  
-
-
-## Client
-The client receives the exercise progress information from the server and continuously updates it.  
-Therefore, the application acts as a client in the seed jumper.  
-
+The Python program (exercise detection) plays the role of the server. Therefore, the application acts as a client in the seed jumper.  
+  
+Information will continue to be updated via communication. 
+- [Server](https://github.com/Jaeuk1211/Seed-jumper/wiki/Python#network-connection) 
+- [Client](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection)  
 
 
 # DataBase
