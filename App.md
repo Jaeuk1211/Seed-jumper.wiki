@@ -6,9 +6,8 @@ There are two modes of exercise program.
 - Challenge
 - Endless
 
-There are two modes of exercise program.
-In the challenge program, you can choose the difficulty level and genre. Infinite mode recommends a program.  
-The exercise class works through communication with the exercise server. For more information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).
+In the challenge program, you can choose the difficulty level and genre. Endless mode recommends a program.  
+The exercise class works through communication with the exercise detection server. For more information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).
   
 # Garden
 
