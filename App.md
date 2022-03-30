@@ -1,5 +1,15 @@
 ![GUI](https://user-images.githubusercontent.com/82634312/160730901-632eceeb-c6d5-4edf-b80f-559e9db276c1.PNG)
 
+# Exercise
+There are two modes of exercise program.
+- Challenge
+- Endless
+
+There are two modes of exercise program.
+In the challenge program, you can choose the difficulty level and genre. Infinite mode recommends a program.  
+Network communication has been used. Please refer to the following items for more information.  
+  
+  
 # Network Connection
 Communication takes place in the excise class  
 The client receives and displays the progress of the exercise from the server while delivering the exercise program information.  
