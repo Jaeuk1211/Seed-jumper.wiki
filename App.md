@@ -46,4 +46,52 @@ print('socket now listening...')
 ```
 
 ## Client
+```
+MyClientTask myClientTask = new MyClientTask("127.0.01", 7777, message);
+        myClientTask.execute();
+```
+```
+//socket communication class
+public class MyClientTask extends AsyncTask<Void, Void, Void>
+```
 
+```
+@Override
+        protected Void doInBackground(Void... arg0) {
+
+            try {
+                while(percent < n)
+                {
+                   //put your code...
+                        }
+                    });
+                }
+
+                socket.close();
+
+            } catch (UnknownHostException e) {
+            } finally{
+                if(socket != null){
+                    try {
+                        socket.close();
+                    } catch (IOException e) {
+                        // TODO Auto-generated catch block
+                        e.printStackTrace();
+                    }
+                }
+            }
+            return null;
+        }
+```
+```
+//socket communication class
+    public class MyClientTask extends AsyncTask<Void, Void, Void>
+```
+```
+//socket communication class
+    public class MyClientTask extends AsyncTask<Void, Void, Void>
+```
+```
+//socket communication class
+    public class MyClientTask extends AsyncTask<Void, Void, Void>
+```
