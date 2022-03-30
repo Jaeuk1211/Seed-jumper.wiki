@@ -1,6 +1,12 @@
 page for python
 
 # Network Connection
+For seed jumpers, the Python program (exercise detection) plays the role of the server.  
+This program checks the progress of exercise and generates information primarily. The information is communicated to the client via a connection.  
+  
+First, when the server opens the connection and waits for a request, the client sends the request and receives an answer.  
+*So, the server must be open for connection.*
+
 ```
 HOST = ""
 PORT = 7777
