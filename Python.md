@@ -1,6 +1,6 @@
 page for python
 
-###Network Connection
+### Network Connection
 ```
 HOST = ""
 PORT = 7777
@@ -11,6 +11,7 @@ print('Socket bind complete')
 s.listen(1)
 print('socket now listening...')
 ```
+Open the socket server and wait for the client's request.  
 
 ```
  conn, addr = s.accept()
@@ -19,6 +20,8 @@ print('socket now listening...')
     result = data.decode("utf-8")
     print('rcv :', result, "len: ", len(data))
 ```
+The detection also starts at the request of the client.  
+Client has exercise program information.  
 
 ```
  output = str(percent) + "#" + str(combo)
@@ -26,3 +29,5 @@ print('socket now listening...')
         #print("percent: ", percent)
         conn.close()
 ```
+Communicate the progress of the exercise to the client.  
+- In *Endless* mode, percentage information is not transmitted.  
