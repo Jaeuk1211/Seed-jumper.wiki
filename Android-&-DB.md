@@ -11,7 +11,7 @@
 ![firebase](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Firebase_Logo.png/1200px-Firebase_Logo.png)
 Google Firebase is a Google-backed application development software that enables developers to develop iOS, Android and Web apps. Firebase provides tools for tracking analytics, reporting and fixing app crashes, creating marketing and product experiment. Firebase is categorized as a NoSQL database program, which stores data in JSON-like documents.
 
-We use Firebase to store and manage our users' exercising records efficiently.
+We use Firebase to store and manage our users' exercise records efficiently.
 
 
 ## 1. Connect Android Project to Firebase
@@ -28,11 +28,11 @@ Make a new project in [Firebase Console](https://console.firebase.google.com/u/0
 
 ### **Step 3. Register App with Firebase**  
 
-**1. Click the Android icon or Add app to launch the setup**  
+   1. Click the **_Android icon_** or **_Add app_** to launch the setup
 
 ![firebase3](https://user-images.githubusercontent.com/79966717/161057237-7cf77834-6693-474f-a17c-7ae62d93ed49.JPG)
 
-**2. Enter Android package name, App nickname and Debug signing certificate SHA-1**  
+   2. Enter **_Android package name_**, **_App nickname_** and **_Debug signing certificate SHA-1_**
 
 ![firebase4](https://user-images.githubusercontent.com/79966717/161057248-e2248b6d-973e-40a2-94c6-a52d718bb1ca.JPG)
 
@@ -45,9 +45,9 @@ Make a new project in [Firebase Console](https://console.firebase.google.com/u/0
 
 ### **Step 4. Add a Firebase configuration File**
 
-   1. Download **google-services.json** file
-   2. Move the configuration file to the **app's module directory (app-level)**
-   3. Set **build.gradle(Project)**
+   1. Download _**google-services.json**_ file
+   2. Move the configuration file to the _**app's module directory (app-level)**_
+   3. Set _**build.gradle(Project)**_
 
 >
     buildscript {
@@ -74,9 +74,7 @@ Make a new project in [Firebase Console](https://console.firebase.google.com/u/0
         }
     }
 
-
-### **Step 5. Add Firebase SDKs to app**
-
+   4. Set **build.gradle(App)**  
 >
     plugins {
       id 'com.android.application'
@@ -88,6 +86,22 @@ Make a new project in [Firebase Console](https://console.firebase.google.com/u/0
         buildToolsVersion "29.0.2"
     }
 
+
+### **Step 5. Add Firebase SDKs to app**
+
+   1. Declare the **dependencies** for the Firebase in app (**build.gradle(App)**)
+
+>
+    dependencies {
+        ...
+        implementation 'com.google.firebase:firebase-database:20.0.3'
+        implementation 'com.google.firebase:firebase-firestore:23.0.0'
+        implementation 'com.google.firebase:firebase-auth:21.0.1'  
+        ...
+    }
+
+   2. Sync the app  
+
 ## 2. Authentication - Google Login
 When user signing up in the Android application, you can check the user's information in _Firebase -> Your project -> Authentication -> Users._
 
@@ -95,15 +109,30 @@ Using this process, store user's information and get UID.
 
 ## 3. Reatime Database
 
+Using Realtime DB to store user's information and exercise record.
+
 >
     └── project
         └── users
             └── UID
-                ├── email: user's email address (=id)
-                ├── name: user's name (=nickname)
-                ├── pwd:
-                ├── weight:
-                └── record: 
-                      ├── average: 
-                      ├── daily:
-                      └── total:
+                ├── email: email address (=id)
+                ├── name: name (=nickname)
+                ├── pwd: password
+                ├── weight: weight (for calculating calorie)
+                ├── garden: 
+                │      ├── badge: 
+                │      └── gardenInfo:
+                └── record: exercise record
+                      ├── clearStage: 
+                      ├── average: average of exercise record
+                      │     ├── calorie: average calories burned
+                      │     ├── count: average number of jumps
+                      │     └── time: average exercise time
+                      ├── daily: daily exercise record
+                      │     ├── calorie: daily calories burned
+                      │     ├── count: daily number of jumps
+                      │     └── time: daily exercise time
+                      └── total: total exercise record
+                            ├── calorie: total calories burned
+                            ├── count: total number of jumps
+                            └── time: total exercise time
