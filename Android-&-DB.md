@@ -15,7 +15,7 @@ We use Firebase to store and manage our users' exercise records efficiently.
 
 
 ## 1. Connect Android Project to Firebase
-Refer to the official [Firebase documentation](https://firebase.google.com/docs/android/setup).
+_Refer to the official [Firebase documentation](https://firebase.google.com/docs/android/setup)._
 
 ### **Step 1. Sign in [Firebase](https://firebase.google.com/) using your Google account**
 
