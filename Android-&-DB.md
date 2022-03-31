@@ -6,13 +6,14 @@
 * minSdkVersion 27
 * targetSdkVersion 31
 
+***
+
 # Firebase
 ![firebase](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Firebase_Logo.png/1200px-Firebase_Logo.png)
 Google Firebase is a Google-backed application development software that enables developers to develop iOS, Android and Web apps. Firebase provides tools for tracking analytics, reporting and fixing app crashes, creating marketing and product experiment. Firebase is categorized as a NoSQL database program, which stores data in JSON-like documents.
 
 We use Firebase to store and manage our users' exercising records efficiently.
 
-***
 
 ## 1. Connect Android Project to Firebase
 Refer to the official [Firebase documentation](https://firebase.google.com/docs/android/setup).
