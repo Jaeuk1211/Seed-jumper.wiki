@@ -19,10 +19,14 @@ Refer to the official [Firebase documentation](https://firebase.google.com/docs/
 
 > **Step 2. Create a Firebase project**
 
-Make a new project in Firebase Console [Firebase Console](https://console.firebase.google.com/u/0/)
+Make a new project in [Firebase Console](https://console.firebase.google.com/u/0/)
 
+![firebase1](https://user-images.githubusercontent.com/79966717/161057185-a436585a-6ed2-43d3-b822-29ec05dc8c71.JPG)
+![firebase2](https://user-images.githubusercontent.com/79966717/161057224-4302221e-badd-4292-9570-c532b55e6520.JPG)
 > **Step 3. Register App with Firebase**
-
+1. Click the Android icon or Add app to launch the setup workflow
+![firebase3](https://user-images.githubusercontent.com/79966717/161057237-7cf77834-6693-474f-a17c-7ae62d93ed49.JPG)
+2. 
 > **Step 4. Add a Firebase configuration File**
 
 > **Step 5. Add Firebase SDKs to app**
