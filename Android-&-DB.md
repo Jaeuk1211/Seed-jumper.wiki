@@ -17,20 +17,38 @@ Refer to the official [Firebase documentation](https://firebase.google.com/docs/
 
 #### **Step 1. Sign in [Firebase](https://firebase.google.com/) using your Google account**
 
-> **Step 2. Create a Firebase project**
+#### **Step 2. Create a Firebase project**
 
 Make a new project in [Firebase Console](https://console.firebase.google.com/u/0/)
 
 ![firebase1](https://user-images.githubusercontent.com/79966717/161057185-a436585a-6ed2-43d3-b822-29ec05dc8c71.JPG)
 ![firebase2](https://user-images.githubusercontent.com/79966717/161058157-00ec9899-c466-4734-88de-faa519816c57.JPG)
 
-> **Step 3. Register App with Firebase**
-1. Click the Android icon or Add app to launch the setup workflow
-![firebase3](https://user-images.githubusercontent.com/79966717/161057237-7cf77834-6693-474f-a17c-7ae62d93ed49.JPG)
-2. 
-> **Step 4. Add a Firebase configuration File**
+#### **Step 3. Register App with Firebase**  
 
-> **Step 5. Add Firebase SDKs to app**
+**1. Click the Android icon or Add app to launch the setup**  
+
+![firebase3](https://user-images.githubusercontent.com/79966717/161057237-7cf77834-6693-474f-a17c-7ae62d93ed49.JPG)
+
+**2. Enter Android package name, App nickname and Debug signing certificate SHA-1**  
+
+![firebase4](https://user-images.githubusercontent.com/79966717/161057248-e2248b6d-973e-40a2-94c6-a52d718bb1ca.JPG)
+
+>
+    *Tips for adding SHA-1 key*
+     (1) Open Android Studio  
+     (2) Click the Gradle button in the upper right.  
+     (3) app -> Tasks -> android -> signingReport  
+     (4) Copy SHA1  
+
+#### **Step 4. Add a Firebase configuration File**
+
+    1. Download google-services.json file  
+    2. Move the configuration file to the app's module directory (app-level)  
+    3. Set build.gradle(Project)  
+
+
+#### **Step 5. Add Firebase SDKs to app**
 
 ### 2. Authentication - Google Login
 When user signing up in the Android application, you can check the user's information in _Firebase -> Your project -> Authentication -> Users._
