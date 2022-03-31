@@ -6,7 +6,6 @@
 * minSdkVersion 27
 * targetSdkVersion 31
 
-***
 
 # Firebase
 ![firebase](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Firebase_Logo.png/1200px-Firebase_Logo.png)
@@ -46,12 +45,48 @@ Make a new project in [Firebase Console](https://console.firebase.google.com/u/0
 
 ### **Step 4. Add a Firebase configuration File**
 
-    1. Download google-services.json file  
-    2. Move the configuration file to the app's module directory (app-level)  
-    3. Set build.gradle(Project)  
+   1. Download **google-services.json** file
+   2. Move the configuration file to the **app's module directory (app-level)**
+   3. Set **build.gradle(Project)**
+
+>
+    buildscript {
+    
+        repositories {
+            google()
+            jcenter()
+
+        }
+        dependencies {
+            classpath 'com.android.tools.build:gradle:4.1.2'
+            classpath 'com.google.gms:google-services:4.3.10'
+
+            // NOTE: Do not place your application dependencies here; they belong
+            // in the individual module build.gradle files
+        }
+    }
+
+    allprojects {
+        repositories {
+            google()
+            jcenter()
+        
+        }
+    }
 
 
 ### **Step 5. Add Firebase SDKs to app**
+
+>
+    plugins {
+      id 'com.android.application'
+      id 'com.google.gms.google-services'  // Google Service Plugin
+    }
+
+    android {
+        compileSdkVersion 31
+        buildToolsVersion "29.0.2"
+    }
 
 ## 2. Authentication - Google Login
 When user signing up in the Android application, you can check the user's information in _Firebase -> Your project -> Authentication -> Users._
@@ -59,3 +94,16 @@ When user signing up in the Android application, you can check the user's inform
 Using this process, store user's information and get UID.
 
 ## 3. Reatime Database
+
+>
+    └── project
+        └── users
+            └── UID
+                ├── email: user's email address (=id)
+                ├── name: user's name (=nickname)
+                ├── pwd:
+                ├── weight:
+                └── record: 
+                      ├── average: 
+                      ├── daily:
+                      └── total:
