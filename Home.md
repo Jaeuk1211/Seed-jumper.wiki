@@ -1,5 +1,5 @@
 
-# motivation
+# Motivation
 ![intro](https://user-images.githubusercontent.com/82634312/160761510-62952cf6-7481-4038-bc34-6c416e3525c3.PNG)
 # System Architecture
 ![systemStructure](https://user-images.githubusercontent.com/82634312/160762305-ae12635d-7ba6-43a2-bd9a-8d290d8a3e24.PNG)
