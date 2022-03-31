@@ -12,6 +12,8 @@ Google Firebase is a Google-backed application development software that enables
 
 We use Firebase to store and manage our users' exercising records efficiently.
 
+***
+
 ### 1. Connect Android Project to Firebase
 Refer to the official [Firebase documentation](https://firebase.google.com/docs/android/setup).
 
