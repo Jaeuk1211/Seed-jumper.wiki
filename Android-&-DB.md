@@ -1,6 +1,6 @@
 # Android
 ## Development Environment
-* Android Studio
+* Android Studio Bumblebee | 2021.1.1 Patch 2
 
 ## Application Version
 * minSdkVersion 27
