@@ -6,7 +6,7 @@
 * minSdkVersion 27
 * targetSdkVersion 31
 
-## Firebase
+# Firebase
 ![firebase](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Firebase_Logo.png/1200px-Firebase_Logo.png)
 Google Firebase is a Google-backed application development software that enables developers to develop iOS, Android and Web apps. Firebase provides tools for tracking analytics, reporting and fixing app crashes, creating marketing and product experiment. Firebase is categorized as a NoSQL database program, which stores data in JSON-like documents.
 
@@ -14,19 +14,19 @@ We use Firebase to store and manage our users' exercising records efficiently.
 
 ***
 
-### 1. Connect Android Project to Firebase
+## 1. Connect Android Project to Firebase
 Refer to the official [Firebase documentation](https://firebase.google.com/docs/android/setup).
 
-#### **Step 1. Sign in [Firebase](https://firebase.google.com/) using your Google account**
+### **Step 1. Sign in [Firebase](https://firebase.google.com/) using your Google account**
 
-#### **Step 2. Create a Firebase project**
+### **Step 2. Create a Firebase project**
 
 Make a new project in [Firebase Console](https://console.firebase.google.com/u/0/)
 
 ![firebase1](https://user-images.githubusercontent.com/79966717/161057185-a436585a-6ed2-43d3-b822-29ec05dc8c71.JPG)
 ![firebase2](https://user-images.githubusercontent.com/79966717/161058157-00ec9899-c466-4734-88de-faa519816c57.JPG)
 
-#### **Step 3. Register App with Firebase**  
+### **Step 3. Register App with Firebase**  
 
 **1. Click the Android icon or Add app to launch the setup**  
 
@@ -43,18 +43,18 @@ Make a new project in [Firebase Console](https://console.firebase.google.com/u/0
      (3) app -> Tasks -> android -> signingReport  
      (4) Copy SHA1  
 
-#### **Step 4. Add a Firebase configuration File**
+### **Step 4. Add a Firebase configuration File**
 
     1. Download google-services.json file  
     2. Move the configuration file to the app's module directory (app-level)  
     3. Set build.gradle(Project)  
 
 
-#### **Step 5. Add Firebase SDKs to app**
+### **Step 5. Add Firebase SDKs to app**
 
-### 2. Authentication - Google Login
+## 2. Authentication - Google Login
 When user signing up in the Android application, you can check the user's information in _Firebase -> Your project -> Authentication -> Users._
 
 Using this process, store user's information and get UID.
 
-### 3. Reatime Database
+## 3. Reatime Database
