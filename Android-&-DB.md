@@ -24,7 +24,7 @@ Make a new project in Firebase Console [Firebase Console](https://console.fireba
 
 > **Step 5. Add Firebase SDKs to app**
 
-### 2. Authentication
+### 2. Authentication - Google Login
 When user signing up in the Android application, you can check the user's information in _Firebase -> Your project -> Authentication -> Users._
 
 Using this process, store user's information and get UID.
