@@ -3,8 +3,8 @@
 * Android Studio
 
 ## Application Version
-* minSdkVersion
-* targetSdkVersion
+* minSdkVersion 27
+* targetSdkVersion 31
 
 ## Firebase
 ![firebase](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Firebase_Logo.png/1200px-Firebase_Logo.png)
