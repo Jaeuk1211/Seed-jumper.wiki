@@ -1,5 +1,5 @@
 # Seed Jumper
-앱에 대한 간략한 소개 추가
+앱에 대한 소개 추가
 
 # Motivation
 ![intro](https://user-images.githubusercontent.com/82634312/160761510-62952cf6-7481-4038-bc34-6c416e3525c3.PNG)
