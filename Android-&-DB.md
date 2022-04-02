@@ -119,11 +119,11 @@ Using Realtime DB to store user's information and exercise record.
                 ├── name: name (=nickname)
                 ├── pwd: password
                 ├── weight: weight (for calculating calorie)
-                ├── garden: 
-                │      ├── badge: 
-                │      └── gardenInfo:
+                ├── garden: data for Garden Page
+                │      ├── badge: badges awarded through record update
+                │      └── gardenInfo: items that the user has to decorate the Garden Page 
                 └── record: exercise record
-                      ├── clearStage: 
+                      ├── clearStage: stages that users cleared
                       ├── average: average of exercise record
                       │     ├── calorie: average calories burned
                       │     ├── count: average number of jumps
