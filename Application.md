@@ -8,14 +8,14 @@ _**Our Seed Jumper app consists of three main parts.**_
 * **Main Page**  
 -Calorie Consumption Check  
 -Exercise  
-* **Garden**
+* **Garden**  
 * **My Page**  
   
 Each element helps exercise and stimulates the desire to collect, stimulating a sense of accomplishment and motivation.  
 It also helps users manage their own exercise records. This is in a different direction. (관련 자료가 있었던것으로 기억함. 추가 필요).  
   
 
-# Main Page  
+# 1. Main Page  
 Through a simple application UI, user can use the app conveniently.  
 It consists of a **calorie consumption check** part and an **exercise mode selection** part.
 
@@ -32,7 +32,7 @@ There are two modes of exercise program.
 The exercise class works through communication with the exercise detection server.  
 For programming information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).  
 
-### Challenge Mode   
+> ### Challenge Mode   
 In the challenge program, you can choose the **difficulty level** and **genre**.  
 To play the upper level, lower level should be cleared.  
 Through this, users who are not familiar with exercise can gradually increase their exercise intensity. 
@@ -41,47 +41,50 @@ The challenge mode also provides sound feedback.
 In addition to voice counting, it induces user motivation through music. The type of music can be selected by genre selection.  
 Also, the level and genre determine the items that can be obtained after clearing the exercise. Experience various exercise programs and acquire various items. the items can be used on the garden page. 
 
-> Information for exercise programs and itmes:  
+> _**Information for exercise programs and items:**_  
 >  
 > ![programs](https://user-images.githubusercontent.com/82634312/160770390-8a7f252d-a5cc-4d4d-90d4-abfd8dacf81b.PNG)  
 
 
-### Endless Mode
+> ### Endless Mode
 
 Endless mode is appropriate to test the user's current athletic ability.  
 When entering this mode, an exercise program is recommended based on the user's exercise record.  
 This mode does not stop until the user stops exercising. users test their physical and endurance with programs that best suit them.  
      
 There are no musical elements like the challenge mode, but it feeds back the user's exercise status through voice counting.  
-Endless mode can also acquire items. There is a list of items different from the challenge.
-  
-# Garden
+Endless mode can also acquire items. There is a list of items different from the challenge.  
+
+
+# 2. Garden
 ## field
 
 ## items
 
-# My Page
+
+# 3. My Page
 It consists of the exercise history and performance.  
 The contents user can check are as follows:
 * **Exercise Scheduler**
 * **Total Exercise Records**
 * **Change User Information**
 
-## Exercise Scheduler  
+> ## Exercise Scheduler  
 ![scheduler](https://user-images.githubusercontent.com/79966717/161408268-2e4fec8b-267d-459e-b704-0ebd20ef8ed6.JPG)  
 User can enter a planned calorie consumption for each date and leave a note. Through the memo box, the user can leave a record of the day's exercise sepecifically. User can manage the exercise goals and records for each date in detail.
 
-## Total Exercise Records  
+> ## Total Exercise Records  
 The accumulated total exercise records stored in the application are shown.  
 ![imageCapture](https://user-images.githubusercontent.com/79966717/161408033-bd24f1c8-c7b5-495a-a7ed-cb7468679275.JPG)  
 
 The contents included in the total exercise records are **the accumulated total exercise time**, **the accumulated total number of skipping ropes**, and **the accumulated total calorie consumption**. Records are continuously updated as user exercises.
 
-## Change User Information  
+> ## Change User Information  
 ![modifyInfoPage](https://user-images.githubusercontent.com/79966717/161408001-91ce2198-d9f4-42a7-90fb-d39b31d00a61.JPG)  
 Users can change their name, password, and weight.  
 Entering the current weight accurately helps users calculate their exact calories burned. (If not entered, calories are calculated based on the basic weight of 55kg.)
   
+
 # Network Connection
 The application acts as a client in the seed jumper. 
 Communication takes place in the exercise class.  
