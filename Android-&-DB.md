@@ -21,19 +21,15 @@ _Refer to the official [Firebase documentation](https://firebase.google.com/docs
 
 ### **Step 2. Create a Firebase project**
 
-Make a new project in [Firebase Console](https://console.firebase.google.com/u/0/)
-
-![firebase1](https://user-images.githubusercontent.com/79966717/161057185-a436585a-6ed2-43d3-b822-29ec05dc8c71.JPG)
-![firebase2](https://user-images.githubusercontent.com/79966717/161058157-00ec9899-c466-4734-88de-faa519816c57.JPG)
+Make a new project in [Firebase Console](https://console.firebase.google.com/u/0/)  
+![firebase5](https://user-images.githubusercontent.com/79966717/161407636-64568c75-cddd-49ab-915a-37c15d1de87d.JPG)
 
 ### **Step 3. Register App with Firebase**  
 
-   1. Click the **_Android icon_** or **_Add app_** to launch the setup
-
+   1. Click the **_Android icon_** or **_Add app_** to launch the setup  
 ![firebase3](https://user-images.githubusercontent.com/79966717/161057237-7cf77834-6693-474f-a17c-7ae62d93ed49.JPG)
 
-   2. Enter **_Android package name_**, **_App nickname_** and **_Debug signing certificate SHA-1_**
-
+   2. Enter **_Android package name_**, **_App nickname_** and **_Debug signing certificate SHA-1_**  
 ![firebase4](https://user-images.githubusercontent.com/79966717/161057248-e2248b6d-973e-40a2-94c6-a52d718bb1ca.JPG)
 
 >
