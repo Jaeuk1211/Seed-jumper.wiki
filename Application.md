@@ -4,9 +4,9 @@ Seed jumper applications are an important factor in motivating users to exercise
 An application is the closest mobile form to modern people, and is the most effective form of continuing to communicate with users.  
 We expect continuous motivation from close contact with user by this.  
   
-Our seed jumper app consists of three main parts.
+_**Our Seed Jumper app consists of three main parts.**_
 * **Main Page**  
--Information  
+-Calorie Consumption Check  
 -Exercise  
   
 * **Garden**
@@ -17,18 +17,21 @@ It also helps users manage their own exercise records. This is in a different di
   
 
 # Main Page
-## Information
-칼로리 소모량과 원형 프로그레스바에 대한 설명을 작성하면 좋을것 같습니다...  
+It consists of a **calorie consumption check** part and an **exercise mode selection** part.
 
+## Calorie Consumption Check
+Through a simple application UI, users can use the app conveniently.  
+Users can check _how many calories they burned today_ in the text view at the top, and easily check _how many calories they have reached their target calories burned_ through a circular progress bar.
 ## Exercise
 There are two modes of exercise program.
-- Challenge
-- Endless
+- **Challenge**
+- **Endless**
 
-The exercise class works through communication with the exercise detection server. For programming information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).  
+The exercise class works through communication with the exercise detection server.  
+For programming information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).  
 
 ### Challenge Mode   
-In the challenge program, you can choose the difficulty level and genre.  
+In the challenge program, you can choose the **difficulty level** and **genre**.  
 To play the upper level, lower level should be cleared.  
 Through this, users who are not familiar with exercise can gradually increase their exercise intensity. 
   
@@ -56,10 +59,22 @@ Endless mode can also acquire items. There is a list of items different from the
 ## items
 
 # My Page
-마이페이지 부분 설명...
+You can see your exercise history and performance.  
+The contents you can check are as follows:
+* **Exercise Scheduler**
+* **Total Exercise Record**
+* **Change User Information**
+
+## Exercise Scheduler
+
+## Total Exercise Record
+You can see the accumulated total exercise records stored in the application.  
+The contents included in the total exercise records are **_the accumulated total exercise time_**, **_the accumulated total number of skipping ropes_**, and **_the accumulated total calorie consumption_**.
+
+## Change User Information
   
 # Network Connection
-the application acts as a client in the seed jumper. 
+The application acts as a client in the seed jumper. 
 Communication takes place in the exercise class.  
 The client receives and displays the progress of the exercise from the server while delivering the exercise program information.  
 The information continuously is updated.    
