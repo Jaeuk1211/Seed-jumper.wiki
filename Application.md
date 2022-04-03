@@ -1,4 +1,4 @@
-![GUI](https://user-images.githubusercontent.com/82634312/160730901-632eceeb-c6d5-4edf-b80f-559e9db276c1.PNG)
+![pages](https://user-images.githubusercontent.com/79966717/161407895-a5721950-8300-4e1e-ad74-4bbef4c06a03.JPG)
 
 Seed jumper applications are an important factor in motivating users to exercise.  
 An application is the closest mobile form to modern people, and is the most effective form of continuing to communicate with users.  
@@ -65,13 +65,18 @@ The contents you can check are as follows:
 * **Total Exercise Record**
 * **Change User Information**
 
-## Exercise Scheduler
+## Exercise Scheduler  
+![scheduler](https://user-images.githubusercontent.com/79966717/161408268-2e4fec8b-267d-459e-b704-0ebd20ef8ed6.JPG)
 
-## Total Exercise Record
+
+## Total Exercise Record  
 You can see the accumulated total exercise records stored in the application.  
-The contents included in the total exercise records are **_the accumulated total exercise time_**, **_the accumulated total number of skipping ropes_**, and **_the accumulated total calorie consumption_**.
+![imageCapture](https://user-images.githubusercontent.com/79966717/161408033-bd24f1c8-c7b5-495a-a7ed-cb7468679275.JPG)  
 
-## Change User Information
+The contents included in the total exercise records are **the accumulated total exercise time**, **the accumulated total number of skipping ropes**, and **the accumulated total calorie consumption**.
+
+## Change User Information  
+![modifyInfoPage](https://user-images.githubusercontent.com/79966717/161408001-91ce2198-d9f4-42a7-90fb-d39b31d00a61.JPG)
   
 # Network Connection
 The application acts as a client in the seed jumper. 
