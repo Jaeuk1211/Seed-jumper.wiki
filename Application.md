@@ -69,8 +69,7 @@ The contents user can check are as follows:
 
 ## Exercise Scheduler  
 ![scheduler](https://user-images.githubusercontent.com/79966717/161408268-2e4fec8b-267d-459e-b704-0ebd20ef8ed6.JPG)  
-User can enter a planned calorie consumption for each date and leave a note. Through the memo box, the user can leave a record of the day's exercise sepecifically.  
-The advantage is that user can manage the exercise goals and records for each date in detail.
+User can enter a planned calorie consumption for each date and leave a note. Through the memo box, the user can leave a record of the day's exercise sepecifically. User can manage the exercise goals and records for each date in detail.
 
 ## Total Exercise Records  
 The accumulated total exercise records stored in the application are shown.  
