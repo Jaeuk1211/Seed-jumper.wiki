@@ -1,6 +1,6 @@
 ![pages](https://user-images.githubusercontent.com/79966717/161407895-a5721950-8300-4e1e-ad74-4bbef4c06a03.JPG)
 
-Seed jumper applications are an important factor in motivating users to exercise.  
+Seed jumper application is an important factor in motivating users to exercise.  
 An application is the closest mobile form to modern people, and is the most effective form of continuing to communicate with users.  
 We expect continuous motivation from close contact with user by this.  
   
@@ -15,11 +15,11 @@ Each element helps exercise and stimulates the desire to collect, stimulating a 
 It also helps users manage their own exercise records. This is in a different direction. (관련 자료가 있었던것으로 기억함. 추가 필요).  
   
 
-# Main Page
+# Main Page  
+Through a simple application UI, user can use the app conveniently.  
 It consists of a **calorie consumption check** part and an **exercise mode selection** part.
 
 ## Calorie Consumption Check
-Through a simple application UI, user can use the app conveniently.  
 User can check _how many calories they burned today_ in the text view at the top, and easily check _how many calories they have reached their planned calories burned_ through a circular progress bar.
 
 The planned calorie consumption can be set through the exercise scheduler on **My Page**.
@@ -61,7 +61,7 @@ Endless mode can also acquire items. There is a list of items different from the
 ## items
 
 # My Page
-User can see the exercise history and performance.  
+It consists of the exercise history and performance.  
 The contents user can check are as follows:
 * **Exercise Scheduler**
 * **Total Exercise Records**
@@ -70,16 +70,18 @@ The contents user can check are as follows:
 ## Exercise Scheduler  
 ![scheduler](https://user-images.githubusercontent.com/79966717/161408268-2e4fec8b-267d-459e-b704-0ebd20ef8ed6.JPG)  
 User can enter a planned calorie consumption for each date and leave a note. Through the memo box, the user can leave a record of the day's exercise sepecifically.  
-The advantage is that the user can manage the exercise goals and records for each date in detail.
+The advantage is that user can manage the exercise goals and records for each date in detail.
 
 ## Total Exercise Records  
-You can see the accumulated total exercise records stored in the application.  
+The accumulated total exercise records stored in the application are shown.  
 ![imageCapture](https://user-images.githubusercontent.com/79966717/161408033-bd24f1c8-c7b5-495a-a7ed-cb7468679275.JPG)  
 
-The contents included in the total exercise records are **the accumulated total exercise time**, **the accumulated total number of skipping ropes**, and **the accumulated total calorie consumption**.
+The contents included in the total exercise records are **the accumulated total exercise time**, **the accumulated total number of skipping ropes**, and **the accumulated total calorie consumption**. Records are continuously updated as user exercises.
 
 ## Change User Information  
-![modifyInfoPage](https://user-images.githubusercontent.com/79966717/161408001-91ce2198-d9f4-42a7-90fb-d39b31d00a61.JPG)
+![modifyInfoPage](https://user-images.githubusercontent.com/79966717/161408001-91ce2198-d9f4-42a7-90fb-d39b31d00a61.JPG)  
+Users can change their name, password, and weight.  
+Entering the current weight accurately helps users calculate their exact calories burned. (If not entered, calories are calculated based on the basic weight of 55kg.)
   
 # Network Connection
 The application acts as a client in the seed jumper. 
