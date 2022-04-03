@@ -8,7 +8,6 @@ _**Our Seed Jumper app consists of three main parts.**_
 * **Main Page**  
 -Calorie Consumption Check  
 -Exercise  
-  
 * **Garden**
 * **My Page**  
   
@@ -20,8 +19,11 @@ It also helps users manage their own exercise records. This is in a different di
 It consists of a **calorie consumption check** part and an **exercise mode selection** part.
 
 ## Calorie Consumption Check
-Through a simple application UI, users can use the app conveniently.  
-Users can check _how many calories they burned today_ in the text view at the top, and easily check _how many calories they have reached their target calories burned_ through a circular progress bar.
+Through a simple application UI, user can use the app conveniently.  
+User can check _how many calories they burned today_ in the text view at the top, and easily check _how many calories they have reached their planned calories burned_ through a circular progress bar.
+
+The planned calorie consumption can be set through the exercise scheduler on **My Page**.
+
 ## Exercise
 There are two modes of exercise program.
 - **Challenge**
@@ -59,17 +61,18 @@ Endless mode can also acquire items. There is a list of items different from the
 ## items
 
 # My Page
-You can see your exercise history and performance.  
-The contents you can check are as follows:
+User can see the exercise history and performance.  
+The contents user can check are as follows:
 * **Exercise Scheduler**
-* **Total Exercise Record**
+* **Total Exercise Records**
 * **Change User Information**
 
 ## Exercise Scheduler  
-![scheduler](https://user-images.githubusercontent.com/79966717/161408268-2e4fec8b-267d-459e-b704-0ebd20ef8ed6.JPG)
+![scheduler](https://user-images.githubusercontent.com/79966717/161408268-2e4fec8b-267d-459e-b704-0ebd20ef8ed6.JPG)  
+User can enter a planned calorie consumption for each date and leave a note. Through the memo box, the user can leave a record of the day's exercise sepecifically.  
+The advantage is that the user can manage the exercise goals and records for each date in detail.
 
-
-## Total Exercise Record  
+## Total Exercise Records  
 You can see the accumulated total exercise records stored in the application.  
 ![imageCapture](https://user-images.githubusercontent.com/79966717/161408033-bd24f1c8-c7b5-495a-a7ed-cb7468679275.JPG)  
 
