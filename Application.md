@@ -5,12 +5,12 @@ An application is the closest mobile form to modern people, and is the most effe
 We expect continuous motivation from close contact with user by this.  
   
 Our seed jumper app consists of three main parts.
-* Main Page  
+* **Main Page**  
 -Information  
 -Exercise  
   
-* Garden
-* My Page  
+* **Garden**
+* **My Page**  
   
 Each element helps exercise and stimulates the desire to collect, stimulating a sense of accomplishment and motivation.  
 It also helps users manage their own exercise records. This is in a different direction. (관련 자료가 있었던것으로 기억함. 추가 필요).  
@@ -24,6 +24,7 @@ It also helps users manage their own exercise records. This is in a different di
 There are two modes of exercise program.
 - Challenge
 - Endless
+
 The exercise class works through communication with the exercise detection server. For programming information, please visit [here](https://github.com/Jaeuk1211/Seed-jumper/wiki/App#network-connection).  
 
 ### Challenge Mode   
