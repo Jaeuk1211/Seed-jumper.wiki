@@ -1,6 +1,6 @@
 Page for python
 
-# Python module
+# Python function
 
 There are 3 functions in the Python program [detectPose(), calculateAngle(), classifyPose()].
 
