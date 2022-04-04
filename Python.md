@@ -1,5 +1,3 @@
-Page for python
-
 # Python function
 
 There are 3 functions in the Python program [detectPose(), calculateAngle(), classifyPose()].
@@ -10,7 +8,106 @@ We have modified 'GoogleMediapipe' and got some insights from 'Bleed AI''s YouTu
 
 ## detectPose()
 
-'''
+This function performs pose detection on an image.
+
+Args:
+    
+image: The input image with a prominent person whose pose landmarks needs to be detected.
+    
+pose: The pose setup function required to perform the pose detection.
+    
+display: A boolean value that is if set to true the function displays the original input image, the resultant image, and the pose landmarks in 3D plot and returns nothing.
+
+Returns:
+    
+output_image: The input image with the detected pose landmarks drawn.
+    
+landmarks: A list of detected landmarks converted into their original scale.
+
+    # Create a copy of the input image.
+    output_image = image.copy()
+
+    # Convert the image from BGR into RGB format.
+    imageRGB = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+
+    # Perform the Pose Detection.
+    results = pose.process(imageRGB)
+
+    # Retrieve the height and width of the input image.
+    height, width, _ = image.shape
+
+    # Initialize a list to store the detected landmarks.
+    landmarks = []
+
+    # Check if any landmarks are detected.
+    if results.pose_landmarks:
+
+        # Draw Pose landmarks on the output image.
+        mp_drawing.draw_landmarks(image=output_image, landmark_list=results.pose_landmarks,
+                                  connections=mp_pose.POSE_CONNECTIONS)
+
+        # Iterate over the detected landmarks.
+        for landmark in results.pose_landmarks.landmark:
+            # Append the landmark into the list.
+            landmarks.append((int(landmark.x * width), int(landmark.y * height),
+                              (landmark.z * width)))
+
+    # Return the output image and the found landmarks.
+    return output_image, landmarks
+
+    
+
+
+## calculateAngle()
+
+This function calculates angle between three different landmarks.
+
+Args:
+
+landmark1: The first landmark containing the x,y and z coordinates.
+
+landmark2: The second landmark containing the x,y and z coordinates.
+
+landmark3: The third landmark containing the x,y and z coordinates.
+
+Returns:
+    
+angle: The calculated angle between the three landmarks.
+
+    # Get the required landmarks coordinates.
+    x1, y1, _ = landmark1
+    x2, y2, _ = landmark2
+    x3, y3, _ = landmark3
+
+    # Calculate the angle between the three points
+    angle = math.degrees(math.atan2(y3 - y2, x3 - x2) - math.atan2(y1 - y2, x1 - x2))
+
+    # Check if the angle is less than zero.
+    if angle < 0:
+        # Add 360 to the found angle.
+        angle += 360
+
+    # Return the calculated angle.
+    return angle
+
+## classifyPose()
+
+This function decides jump poses depending upon the angles of various body joints.
+
+Args:
+
+landmarks: A list of detected landmarks of the person whose pose needs to be classified.
+    
+output_image: A image of the person with the detected pose landmarks drawn.
+    
+display: A boolean value that is if set to true the function displays the resultant image with the pose label written on it and returns nothing.
+
+Returns:
+
+output_image: The image with the detected pose landmarks drawn and label & combo written.
+    
+label: The status that you are jumping or not.
+
     # Initialize the label of the pose. It is not known at this stage.
     label = 'Not jumping'
 
@@ -68,22 +165,13 @@ We have modified 'GoogleMediapipe' and got some insights from 'Bleed AI''s YouTu
         # Update the color (to green) with which the label will be written on the image.
         color = (0, 255, 0)
 
-        # Write the label on the output image.
+    # Write the label on the output image.
     cv2.putText(output_image, label, (10, 30), cv2.FONT_HERSHEY_PLAIN, 2, color, 2)
 
     # Return the output image and the classified label.
     return output_image, label
-'''
 
-## calculateAngle()
-
-'''
-'''
-
-## classifyPose()
-
-'''
-'''
+    
 
 # Network Connection
 For seed jumpers, the Python program (exercise detection) plays the role of the server.  
