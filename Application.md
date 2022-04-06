@@ -57,10 +57,30 @@ Endless mode can also acquire items. There is a list of items different from the
 
 
 # 2. Garden
+This is a space where you can use the items obtained by the achievement of the exercise program.  
+Users can decorate their own gardens with items they own.   
+The Garden page supports fields where items can be placed, item selection slots, and deletion.  
+All garden information is stored and managed in a user-specific database.
 ## field
+(사진)  
+The garden is made up of squares of 3×3. Users can place and decorate up to 9 items.  
+If the user tries to place nine or more items, a guide message is output.  
+When the field does not have any items, a message is output even if you press the delete button.  
+   
+Garden field information changed by the user is stored in real time.  
+That is, the user's garden is accurately stored by storing the garden information immediately after the change.
+
 
 ## items
-
+(사진)  
+Items appear in the RecyclerView at the bottom of the screen.  
+Items can be checked through scrolling in the horizontal direction.  
+The button at the top of the RecyclerView indicates the type of item.  
+Plant items can be checked when the pot icon is in the state. the house icon state can check the list of garden objects.  
+   
+All items are initially unavailable. The item at this time is shown as a lock image.  
+Each item has a release condition, so items are acquired step by step according to the user's exercise achievement.  
+Item information held by the user is stored in a database.
 
 # 3. My Page
 It consists of the exercise history and performance.  
