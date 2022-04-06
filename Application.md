@@ -57,7 +57,7 @@ Endless mode can also acquire items. There is a list of items different from the
 
 
 # 2. Garden
-![garden](https://user-images.githubusercontent.com/82634312/161893706-a9bf4993-b157-41f7-9cfa-a25a39ab3fc4.png)
+![garden](https://user-images.githubusercontent.com/82634312/161893706-a9bf4993-b157-41f7-9cfa-a25a39ab3fc4.png)  
 This is a space where you can use the items obtained by the achievement of the exercise program.  
 Users can decorate their own gardens with items they own.   
 The Garden page supports fields where items can be placed, item selection slots, and deletion.  
