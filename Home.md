@@ -9,7 +9,7 @@ Seed jumpoer is a posture recognition jump rope program using CV libraries. In t
 
 
 # Network Connection
-This is a page for guide coonection structure.
+This is a page for guide connection structure.
 
 ![connection_structure](https://user-images.githubusercontent.com/82634312/160727611-4c0b3707-7edc-4c53-a395-7be767df8fe5.PNG)
 
