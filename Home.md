@@ -1,6 +1,6 @@
 # Seed Jumper
 
-Seed jumpoer is a posture recognition jump rope program using CV libraries. In the linked app, you can monitor your exercise status, acquire seeds or plants as a reward for exercise, and decorate your personal garden with the acquired content.
+Seed jumper is a posture recognition jump rope program using CV libraries. In the linked app, you can monitor your exercise status, acquire seeds or plants as a reward for exercise, and decorate your personal garden with the acquired content.
 
 # Motivation
 ![intro](https://user-images.githubusercontent.com/82634312/160761510-62952cf6-7481-4038-bc34-6c416e3525c3.PNG)
