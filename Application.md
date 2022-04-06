@@ -120,7 +120,7 @@ Communication takes place in the exercise class.
 The client receives and displays the progress of the exercise from the server while delivering the exercise program information.  
 The information continuously is updated.    
 
-## Call MyClientTask() - Start Connection  
+## Start Connection  
 ```
 MyClientTask myClientTask = new MyClientTask(address, portNum, message);
         myClientTask.execute();
