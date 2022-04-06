@@ -57,14 +57,14 @@ Endless mode can also acquire items. There is a list of items different from the
 
 
 # 2. Garden
-![garden](https://user-images.githubusercontent.com/82634312/161894051-747a28fa-1b1c-45f0-918b-4b5c06126f8d.png)
-
+![garden](https://user-images.githubusercontent.com/82634312/161898727-de345a80-2b55-476f-bc6a-776c0855dec6.png)  
+   
 This is a space where you can use the items obtained by the achievement of the exercise program.  
 Users can decorate their own gardens with items they own.   
 The Garden page supports fields where items can be placed, item selection slots, and deletion.  
 All garden information is stored and managed in a user-specific database.
 ## field
-(사진)  
+![field](https://user-images.githubusercontent.com/82634312/161897009-b80ad19a-94a0-4865-8774-04714eafe3d4.png)  
 The garden is made up of squares of 3×3. Users can place and decorate up to 9 items.  
 If the user tries to place nine or more items, a guide message is output.  
 When the field does not have any items, a message is output even if you press the delete button.  
@@ -74,7 +74,8 @@ That is, the user's garden is accurately stored by storing the garden informatio
 
 
 ## items
-(사진)  
+![recyclerView](https://user-images.githubusercontent.com/82634312/161897366-58ac72ca-3188-4c31-8796-16db2bdb5a84.png)  
+
 Items appear in the RecyclerView at the bottom of the screen.  
 Items can be checked through scrolling in the horizontal direction.  
 The button at the top of the RecyclerView indicates the type of item.  
@@ -82,7 +83,13 @@ Plant items can be checked when the pot icon is in the state. the house icon sta
    
 All items are initially unavailable. The item at this time is shown as a lock image.  
 Each item has a release condition, so items are acquired step by step according to the user's exercise achievement.  
-Item information held by the user is stored in a database.
+Item information held by the user is stored in a database.  
+   
+    
+    
+> _**Images for items:**_  
+>  
+> ![items](https://user-images.githubusercontent.com/82634312/161897831-ade483ac-4943-45cd-97be-b8458f4fbf0c.png)  
 
 # 3. My Page
 It consists of the exercise history and performance.  
