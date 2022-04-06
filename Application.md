@@ -114,26 +114,28 @@ Users can change their name, password, and weight.
 Entering the current weight accurately helps users calculate their exact calories burned. (If not entered, calories are calculated based on the basic weight of 55kg.)
   
 
-# Network Connection
+# 4. Network Connection
 The application acts as a client in the seed jumper. 
 Communication takes place in the exercise class.  
 The client receives and displays the progress of the exercise from the server while delivering the exercise program information.  
 The information continuously is updated.    
 
+## Call MyClientTask() - Start Connection  
 ```
 MyClientTask myClientTask = new MyClientTask(address, portNum, message);
         myClientTask.execute();
 ```
 Method for the client to initiate communication.  
 Put in onCreate() class.  
-  
-  
+   
+### MyClientTask()  
 ```
 //socket communication class
 public class MyClientTask extends AsyncTask<Void, Void, Void>
 ```
 Socket communication is run by thread.  
 
+## doInBackground()
 ```
 @Override
         protected Void doInBackground(Void... arg0) {
