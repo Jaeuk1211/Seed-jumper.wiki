@@ -1,8 +1,39 @@
+# References
+
+<img width="361" alt="스크린샷 2022-04-07 오후 6 31 52" src="https://user-images.githubusercontent.com/76028521/162168657-e4035bde-ae5c-4c11-956c-8eb46a3b4ca5.png">
+<img width="361" alt="스크린샷 2022-04-07 오후 6 35 01" src="https://user-images.githubusercontent.com/76028521/162169288-dc8b4af6-5cd9-4691-bb3e-6c34e8988e4f.png">
+
+
+We used python library 'OpenCV'. 
+
+Also, we have modified 'GoogleMediapipe' and got some insights from 'Bleed AI''s YouTube Video [Real-Time 3D Pose Detection & Pose Classification | Mediapipe | OpenCV | Python]
+
+### OpenCV
+
+OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision. Originally developed by Intel, it was later supported by Willow Garage then Itseez (which was later acquired by Intel). The library is cross-platform and free for use under the open-source Apache 2 License. Starting with 2011, OpenCV features GPU acceleration for real-time operations.
+
+(Decription from Wikipedia)
+
+### Google Mediapipe
+
+Human pose estimation from video plays a critical role in various applications such as quantifying physical exercises, sign language recognition, and full-body gesture control. For example, it can form the basis for yoga, dance, and fitness applications. It can also enable the overlay of digital content and information on top of the physical world in augmented reality.
+
+MediaPipe Pose is a ML solution for high-fidelity body pose tracking, inferring 33 3D landmarks and background segmentation mask on the whole body from RGB video frames utilizing our BlazePose research that also powers the ML Kit Pose Detection API. Current state-of-the-art approaches rely primarily on powerful desktop environments for inference, whereas our method achieves real-time performance on most modern mobile phones, desktops/laptops, in python and even on the web.
+
+(Decription from Google MediaPipe - Pose)
+
+#
+
+<img width="1250" alt="스크린샷 2022-04-07 오후 6 28 58" src="https://user-images.githubusercontent.com/76028521/162168063-8f83d3c8-3a9e-4f68-9162-e54747a257b7.png">
+
+32 body joints can be recognized, and the recognized joints are displayed on the camera. (drawn lines and points are called landmarks)
+
+After setting a certain standard, the poses are classified using the angles of each landmark.
+
+
 # Python function
 
 There are 3 functions in the Python program [detectPose(), calculateAngle(), classifyPose()].
-
-We have modified 'GoogleMediapipe' and got some insights from 'Bleed AI''s YouTube Video [Real-Time 3D Pose Detection & Pose Classification | Mediapipe | OpenCV | Python]
 
 <img width="1026" alt="스크린샷 2022-04-04 오후 7 51 35" src="https://user-images.githubusercontent.com/76028521/161529273-012382a7-f611-4fc8-96ab-0044269456b3.png">
 
