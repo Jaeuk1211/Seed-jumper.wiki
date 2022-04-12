@@ -11,9 +11,11 @@ _**Our Seed Jumper app consists of three main parts.**_
 * **Garden**  
 * **My Page**  
   
-Each element helps exercise and stimulates the desire to collect, stimulating a sense of accomplishment and motivation.  
-It also helps users manage their own exercise records. This is in a different direction. (관련 자료가 있었던것으로 기억함. 추가 필요).  
-  
+Each element helps exercise and stimulates the desire to collect, stimulating a sense of accomplishment and motivation. It also helps users manage their own exercise records.  
+
+The reason for the low usability of the existing healthcare applications is that it is not easy for users to use mobile healthcare applications and there is no strong motivation for continuing health care or positive changes in health. _(양희원 (2018).소비자의 스마트폰 사용행태 분석과 모바일 헬스케어 어플리케이션의 기능 및 사용의도에 대한 연구. 석사학위, 대전대학교 대학원, 13)_  
+Interaction with users, which was lacking in existing applications, is designed so that users can respond to feedback in real time through sensory feedback and game elements. During exercise, it responds to auditory feedback to achieve a goal, and creates an exercise application so that interaction and motivation can occur immediately through scores and rankings that are checked after exercise is over. _(최낙환, 정연찬 (2018). 셀프 트레이닝을 위한 피트니스 디바이스 개발에 관한 연구. 한국HCI학회 학술대회, 193-196)_  
+We try to improve the problems of the existing application. It should be differentiated from existing products in terms of exercise effect and motivation.
 
 # 1. Main Page  
 Through a simple application UI, user can use the app conveniently.  
