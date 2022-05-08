@@ -13,3 +13,6 @@ We performed SWOT analysis on our project
 These days, there are high interest in workout. We expect that our project can attract the people's attention
 ### Threat
 There are many other jump rope apps. It is important to have different distinction from the other apps
+
+
+# 4P Analysis
