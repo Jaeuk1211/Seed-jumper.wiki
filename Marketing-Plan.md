@@ -16,3 +16,14 @@ There are many other jump rope apps. It is important to have different distincti
 
 
 # 4P Analysis
+## Product
+* Development of an application that can be easily exercised in daily life by targeting people who are not familiar with exercise
+* Advantages of smart jumping rope + Advantages of exercise applications -> Increased convenience
+   1. In addition to basic counting and record storage, it is possible to check whether you are exercising with the right posture
+   2. It has audio feedback and motivation functions.
+   3. No need to purchase smart jump rope (Low barrier to entry, Lower initial cost)
+* Interesting factors that keep users exercising
+   1. Exercise course recommendation algorithm
+   2. Motivating factors (Music, Get plant items when achieving goals)
+
+## Price
