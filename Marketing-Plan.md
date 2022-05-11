@@ -3,15 +3,15 @@
 
 We performed SWOT analysis on our project
 
-### Strength
+## Strength
 1. Can perform 'Jump rope' without rope
 2. Can get some motivations from the app (monitoring funtion, garden page)
-### Weak
+## Weak
 1. Our project focuses on only 'Jump rope''
 2. Limited types of plants for garden page
-### Opportunity
+## Opportunity
 These days, there are high interest in workout. We expect that our project can attract the people's attention
-### Threat
+## Threat
 There are many other jump rope apps. It is important to have different distinction from the other apps
 
 
@@ -27,6 +27,21 @@ There are many other jump rope apps. It is important to have different distincti
    2. Motivating factors (Music, Get plant items when achieving goals)
 
 ## Price  
+-**Improved price competitiveness with low prices** compared with smart jump rope    
+-3,500 won per month for application payment after 3 months of free service    
+-Compared to competitive exercise applications, add additional services (various functions) for the price    
+-Earning revenue from banner advertising costs within the application    
+
+_**Same industry price analysis**_
+1. Exercise application price:
+- SmartRope, Smart Gym, Rope Pro, SmartSkip, JUMFIT - Free
+- YaoYao (Apple Watch Jump Rope Application) - 3900 won
+2. Smart Jump Rope Price:
+- SmartRope Rookie(Linked with Smart Rope) - 39,800 won
+- SmartRope LED - 88,000 won
+- Piu(Linked with SKIPJOY) - 29,900won
+3. Normal Jump Rope Price:
+- Average about 8000 won
 
 
   
