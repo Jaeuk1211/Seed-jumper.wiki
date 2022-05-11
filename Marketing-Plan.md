@@ -26,4 +26,33 @@ There are many other jump rope apps. It is important to have different distincti
    1. Exercise course recommendation algorithm
    2. Motivating factors (Music, Get plant items when achieving goals)
 
-## Price
+## Price  
+
+
+  
+## Place  
+* Application Store  
+  Register and distribute applications in mobile application stores, including Google App Store.  
+* Targeting Partner Companies  
+  cooperate with sports industries such as fitness centers and sports industry companies.  
+  It induces consumers who are interested in sports to install applications.
+  
+## Promotion  
+* Advertisement  
+  1. Web Site  
+     - Expose an application ad to a website banner. 
+  2. Social Network Service
+     Viral Marketing
+     Official Promotion Account Operation.  
+     - The main target of the application is the general public who is not familiar with exercise, so the account is operated so that consumers can feel friendly.  
+     - Need to operate familiarly and humanely rather than officially. Active communication with service users.  
+
+  3. YouTube Review  
+     - Request for review on Internet broadcasting such as YouTube.  
+     - The target channel need to gradually expanded to diverse content channels for gaining various customer groups.  
+
+* Promoting to secure partner companies  
+  1. presentation
+  2. dispatch of salespeople  
+
+  Need to target companies first in order to build partners. Fatigue the application and build partnership.
